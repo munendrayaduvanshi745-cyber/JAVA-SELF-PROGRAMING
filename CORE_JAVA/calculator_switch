@@ -1,0 +1,44 @@
+import java.util.*;
+public class calculator_switch{
+    public static void main(String args[]){
+        Scanner sc  = new Scanner(System.in);
+        System.out.println("enter the num1");
+        double num1 = sc.nextDouble();
+        System.out.println("enter the num2");
+        double num2 = sc.nextDouble();
+        System.out.println("enter the operators + , - , % , /  ");
+        char operator =sc.next();
+        int result=0;
+        switch(operator){
+            case('+'):
+                   result = num1 + num2;
+                  System.out.println("sum of two numbers num1 + num2"+result);
+                  break;
+             case('-'):
+                   result = num1 - num2;
+                  System.out.println("subtraction of two numbers num1 + num2"+result);
+                  break;
+            case('*'):
+                   result = num1 * num2;
+                  System.out.println("multiplication of of two numbers num1 + num2"+result);
+                  break;
+            case('/'):
+                     if(num2 !=0){
+                         result= num1 / num2 ;
+                         System.out.println(result);
+                     }
+                     else{
+                         System.out.println("divider can not be zero");
+                     }
+                  break;
+            default:
+                    System.out.println("not valid");
+                    break;
+
+
+        }
+
+        sc.close();
+
+    }
+}
